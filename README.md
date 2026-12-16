@@ -60,7 +60,9 @@ Production-VPC was successfully created with CIDR 10.0.0.0/16.
 
 Screenshot – VPC Creation
 
-<img width="1124" alt="Production VPC creation" src="./screenshots/01-vpc.png" />---
+![VPC Creation](screenshorts/01-vpc.png)
+
+---
 
 3. Create 6 Subnets
 
