@@ -60,7 +60,7 @@ Production-VPC was successfully created with CIDR 10.0.0.0/16.
 
 Screenshot – VPC Creation
 
-![VPC Creation](screenshorts/01-vpc.png)
+![VPC Creation](screenshots/01-vpc.png)
 
 ---
 
